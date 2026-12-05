@@ -36,8 +36,8 @@ function redhawk_banner(){
   ██║  ██║███████╗██████╔╝   ###     ###   @@@     @@@     \      \/      /    |   |\   \
   ╚═╝  ╚═╝╚══════╝╚═════╝    ###     ###   @@@     @@@      \____/\/\____/     |___| \___\
                                                                 |0\/0|
-         {C} Coded By - RobzzVCX         \/\/
-                                                                  \/ \e[97m [$] Shout Out - You ;)
+         {C} Script By - RobzzVCX         \/\/
+                                                                  \/ \e[97m [$] crot Out in- You ;)
 \e[32m
   \n";
 }
